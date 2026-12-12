@@ -1,6 +1,6 @@
 ---
 title: Oyster Bay
 url: /oyster-bay/
-latitude: 40.872
-longitude: -73.531
+latitude: 40.874
+longitude: -73.532
 ---

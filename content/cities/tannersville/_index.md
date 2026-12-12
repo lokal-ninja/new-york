@@ -1,6 +1,6 @@
 ---
 title: Tannersville
 url: /tannersville/
-latitude: 42.2
-longitude: -74.193
+latitude: 42.204
+longitude: -74.202
 ---
