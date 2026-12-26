@@ -1,6 +1,6 @@
 ---
 title: Lancaster
 url: /lancaster/
-latitude: 42.923
-longitude: -78.622
+latitude: 42.908
+longitude: -78.672
 ---

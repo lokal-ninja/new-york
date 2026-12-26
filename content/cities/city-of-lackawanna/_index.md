@@ -1,6 +1,6 @@
 ---
 title: City of Lackawanna
 url: /city-of-lackawanna/
-latitude: 42.826
-longitude: -78.824
+latitude: 42.831
+longitude: -78.849
 ---
